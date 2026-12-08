@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="24" fill="#F4F4F5"/>
+  <ellipse cx="200" cy="282" rx="102" ry="11" fill="#E0E0E4" opacity="0.8"/>
+  <!-- Sport Zip Crop Top (Left) -->
+  <path d="M104 68 L130 58 Q144 68 158 58 L184 68 L210 144 L190 150 L178 106 L178 164 H110 L110 106 L98 150 L78 144 Z" fill="#1F2421" stroke="#0F1210" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="144" y1="64" x2="144" y2="164" stroke="#D1D5DB" stroke-width="1.8"/>
+  <rect x="110" y="152" width="68" height="12" fill="#2E3531"/>
+  <!-- High-Waist Sport Leggings (Right) -->
+  <path d="M236 74 H304 L318 268 H282 L270 154 L258 268 H222 Z" fill="#3B4D46" stroke="#22302B" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="236" y="74" width="68" height="20" rx="2" fill="#2A3933" stroke="#22302B" stroke-width="1.8"/>
+  <!-- Minimalist Stripe Accent -->
+  <line x1="306" y1="96" x2="315" y2="264" stroke="#EAE6DF" stroke-width="2"/>
+</svg>

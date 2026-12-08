@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="24" fill="#F7F4F0"/>
+  <ellipse cx="200" cy="280" rx="108" ry="12" fill="#E5DDD3" opacity="0.7"/>
+  <!-- Tailored Oversized Linen Shirt -->
+  <path d="M148 56 L176 46 Q200 62 224 46 L252 56 L306 102 L286 138 L256 118 L256 262 Q200 272 144 262 L144 118 L114 138 L94 102 Z" fill="#FAF8F5" stroke="#CFC6BA" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Collar -->
+  <path d="M174 46 L194 84 L164 76 L148 56" fill="#EFEAE2" stroke="#CFC6BA" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M226 46 L206 84 L236 76 L252 56" fill="#EFEAE2" stroke="#CFC6BA" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Placket & Buttons -->
+  <line x1="200" y1="80" x2="200" y2="265" stroke="#D8D0C5" stroke-width="2"/>
+  <circle cx="200" cy="105" r="3" fill="#B5A999"/>
+  <circle cx="200" cy="140" r="3" fill="#B5A999"/>
+  <circle cx="200" cy="175" r="3" fill="#B5A999"/>
+  <circle cx="200" cy="210" r="3" fill="#B5A999"/>
+  <circle cx="200" cy="245" r="3" fill="#B5A999"/>
+  <!-- Chest Pocket -->
+  <path d="M216 118 H244 V148 Q230 154 216 148 Z" fill="#F3EFE9" stroke="#CFC6BA" stroke-width="1.8"/>
+  <!-- Cuffs -->
+  <path d="M98 106 L118 134" stroke="#D8D0C5" stroke-width="1.8"/>
+  <path d="M302 106 L282 134" stroke="#D8D0C5" stroke-width="1.8"/>
+</svg>

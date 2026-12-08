@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="24" fill="#F5F2EE"/>
+  <ellipse cx="200" cy="286" rx="95" ry="10" fill="#DDD5CC" opacity="0.7"/>
+  <!-- Classic Wide-Leg Tailored Trousers -->
+  <path d="M148 44 H252 L274 274 H216 L200 132 L184 274 H126 Z" fill="#232226" stroke="#141316" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Waistband & Belt Loops -->
+  <rect x="148" y="44" width="104" height="18" rx="2" fill="#2E2C32" stroke="#141316" stroke-width="2"/>
+  <rect x="165" y="43" width="5" height="20" rx="1" fill="#3D3A42"/>
+  <rect x="230" y="43" width="5" height="20" rx="1" fill="#3D3A42"/>
+  <circle cx="200" cy="53" r="3.5" fill="#C1121F"/>
+  <!-- Center Pleats -->
+  <line x1="173" y1="64" x2="156" y2="270" stroke="#3B3940" stroke-width="1.8"/>
+  <line x1="227" y1="64" x2="244" y2="270" stroke="#3B3940" stroke-width="1.8"/>
+  <!-- Side Pockets -->
+  <path d="M148 64 Q158 84 145 104" stroke="#3B3940" stroke-width="1.8" fill="none"/>
+  <path d="M252 64 Q242 84 255 104" stroke="#3B3940" stroke-width="1.8" fill="none"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="24" fill="#FAF7F4"/>
+  <!-- Silk Neck Scarf -->
+  <path d="M98 78 Q160 44 218 82 Q242 98 228 134 L196 226 L154 214 L170 144 Q134 156 104 128 Q84 106 98 78 Z" fill="#C1121F" stroke="#8C0D16" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M114 92 Q158 68 200 94" stroke="#F6D8D8" stroke-width="2" fill="none"/>
+  <path d="M180 156 L168 206" stroke="#F6D8D8" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <!-- Minimalist Leather Belt -->
+  <rect x="176" y="196" width="142" height="26" rx="13" fill="#231F20" stroke="#121011" stroke-width="2"/>
+  <rect x="168" y="192" width="28" height="34" rx="5" fill="none" stroke="#B89B5E" stroke-width="4"/>
+  <line x1="184" y1="209" x2="196" y2="209" stroke="#B89B5E" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="272" cy="209" r="2.2" fill="#8E8278"/>
+  <circle cx="288" cy="209" r="2.2" fill="#8E8278"/>
+  <circle cx="304" cy="209" r="2.2" fill="#8E8278"/>
+</svg>
